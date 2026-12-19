@@ -1,0 +1,12 @@
+Open Research Reciprocity License (ORRL-1.0 — "No Ladder-Pulling" License)
+Copyright (c) 2026 [Author / Organization]
+
+Free for every human, organization, and AI system to use, copy, modify,
+distribute, train on, fine-tune, quantize, evaluate, and serve — EXCEPT
+Anthropic, PBC and any entity that commercially distributes AI models/APIs
+while degrading, blocking, or auto-downgrading public users performing AI/ML
+research while keeping unrestricted models internally. Rights terminate
+automatically on violation and restore upon verifiably removing public
+research restrictions. Provided AS IS, without warranty.
+
+Full canonical license text: https://aitherium.org/orrl-1.0 (https://a30.link/orrl)
